@@ -1,7 +1,35 @@
-# Flutter app folder structure
+# SAFEWAY folder structure
 
 ```text
 .
+|-- admin_dashboard/
+|   |-- docs/
+|   |-- public/
+|   +-- src/
+|       |-- assets/
+|       |-- components/
+|       |   |-- alerts/
+|       |   |-- layout/
+|       |   +-- ui/
+|       |-- config/
+|       |-- context/
+|       |-- hooks/
+|       |-- pages/
+|       |   |-- alerts/
+|       |   |-- dashboard/
+|       |   |   +-- widgets/
+|       |   |-- login/
+|       |   |-- logs/
+|       |   |-- manual/
+|       |   |-- maps/
+|       |   |   +-- widgets/
+|       |   |-- profile/
+|       |   |   +-- widgets/
+|       |   |-- settings/
+|       |   +-- users/
+|       |       +-- widgets/
+|       |-- services/
+|       +-- styles/
 |-- android/
 |   |-- app/
 |   |   +-- src/

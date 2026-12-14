@@ -4,8 +4,8 @@ SAFEWAY is a Flutter app that helps drivers notice potential road hazards and
 review what they encountered on a trip. It uses the phone's camera for on-device
 hazard detection and GPS for speed feedback.
 
-This public capstone submission documents the Flutter driver app and its
-[folder structure](FOLDER_STRUCTURE.md).
+This public capstone submission documents the Flutter driver app and lists the
+[Flutter app and admin dashboard folders](FOLDER_STRUCTURE.md).
 
 ## Driver app features and modules
 
@@ -40,10 +40,10 @@ also depend on the build, connectivity, and service availability.
 
 ## Installation and local run
 
-The commands below apply to an authorized copy of the Flutter source. This
-repository contains the folder layout and documentation only. The admin
-dashboard, backend, full-system setup, dependency manifests, database schema
-files, migrations, and initialization scripts are outside this public submission.
+The commands below apply to an authorized copy of the Flutter source. The
+dashboard is represented by blank folders in this submission. Dashboard
+source, backend files, full-system setup, dependency manifests, database
+schemas, migrations, and initialization scripts are outside this public submission.
 
 For a connected Android debug session, enable USB debugging and connect the phone.
 Start the approved isolated local API on your workstation separately. From the
